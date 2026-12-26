@@ -3,7 +3,7 @@
 Semantic search over PDF documents, returning the source file and page number
 for every result. Embeddings and search run locally.
 
-**Status:** ingestion and search work. Answer generation is in progress.
+**Status:** search and cited answers work. Evaluation is in progress.
 
 ## How it works
 
@@ -20,6 +20,8 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m rag.ingest
 .\.venv\Scripts\python.exe -c "from rag.store import search; print(search('What are the CSF Tiers?'))"
+ollama pull llama3.2:3b
+.\.venv\Scripts\python.exe -m rag.generate "What is confabulation in generative AI?"
 ```
 
 ## Data
@@ -34,7 +36,7 @@ Three public NIST publications: AI 100-1, AI 600-1 and CSWP 29.
 
 ## Roadmap
 
-- Next: cited answers with a local LLM (Ollama), FastAPI, MCP server
+- Next: FastAPI, MCP server
 - Next: evaluation (Recall@K, MRR, token usage), tests, CI, Docker
 - Later: reranking, hybrid search (BM25 + vector), OCR and multimodal input
 - Later: LangGraph agent, Gradio demo on Hugging Face Spaces
