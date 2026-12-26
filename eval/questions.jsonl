@@ -1,0 +1,17 @@
+{"question": "What makes an AI system trustworthy?", "source": "nist.ai.100-1.pdf", "pages": [8, 17]}
+{"question": "Which AI RMF function applies across all the others?", "source": "nist.ai.100-1.pdf", "pages": [5, 25, 27]}
+{"question": "How is risk defined in the AI RMF?", "source": "nist.ai.100-1.pdf", "pages": [9]}
+{"question": "What is the difference between explainability and interpretability?", "source": "nist.ai.100-1.pdf", "pages": [21, 22]}
+{"question": "What are the main categories of AI bias?", "source": "nist.ai.100-1.pdf", "pages": [23]}
+{"question": "How do AI risks differ from traditional software risks?", "source": "nist.ai.100-1.pdf", "pages": [6, 43]}
+{"question": "Why do AI systems make up false facts?", "source": "NIST.AI.600-1.pdf", "pages": [10]}
+{"question": "Can people become emotionally attached to AI systems?", "source": "NIST.AI.600-1.pdf", "pages": [8, 13]}
+{"question": "How much carbon can training a large language model emit?", "source": "NIST.AI.600-1.pdf", "pages": [12]}
+{"question": "What is the difference between direct and indirect prompt injection?", "source": "NIST.AI.600-1.pdf", "pages": [15]}
+{"question": "What can go wrong when models are trained on AI-generated data?", "source": "NIST.AI.600-1.pdf", "pages": [13]}
+{"question": "Has a fake AI image ever affected the stock market?", "source": "NIST.AI.600-1.pdf", "pages": [14]}
+{"question": "Why is GOVERN at the center of the CSF wheel?", "source": "NIST.CSWP.29.pdf", "pages": [9]}
+{"question": "What are the names of the four CSF Tiers?", "source": "NIST.CSWP.29.pdf", "pages": [12, 31]}
+{"question": "What is the difference between a Current Profile and a Target Profile?", "source": "NIST.CSWP.29.pdf", "pages": [11, 31]}
+{"question": "Which function deals with getting back to normal after a cyberattack?", "source": "NIST.CSWP.29.pdf", "pages": [9, 27]}
+{"question": "What are the steps for creating an organizational profile?", "source": "NIST.CSWP.29.pdf", "pages": [12]}

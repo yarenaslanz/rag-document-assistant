@@ -3,7 +3,7 @@
 Semantic search over PDF documents, returning the source file and page number
 for every result. Embeddings and search run locally.
 
-**Status:** search and cited answers work. Evaluation is in progress.
+**Status:** search, cited answers and retrieval evaluation work.
 
 ## How it works
 
@@ -23,6 +23,19 @@ py -3.12 -m venv .venv
 ollama pull llama3.2:3b
 .\.venv\Scripts\python.exe -m rag.generate "What is confabulation in generative AI?"
 ```
+## Evaluation
+
+17 questions, each labeled with the PDF pages that answer it. A question counts
+as a hit at K if any correct page appears in the top K chunks.
+
+| Version | Recall@1 | Recall@3 | Recall@5 | MRR@5 |
+|---|---|---|---|---|
+| Baseline | 0.65 | 0.82 | 0.88 | 0.75 |
+
+Questions were drafted with AI assistance and partly verified by hand.
+The set is small: one question changes Recall by about 0.06.
+
+Run it with `python -m eval.evaluate`.
 
 ## Data
 
@@ -36,7 +49,6 @@ Three public NIST publications: AI 100-1, AI 600-1 and CSWP 29.
 
 ## Roadmap
 
-- Next: FastAPI, MCP server
-- Next: evaluation (Recall@K, MRR, token usage), tests, CI, Docker
+- Next: evaluation of token usage, tests, CI, Docker
 - Later: reranking, hybrid search (BM25 + vector), OCR and multimodal input
 - Later: LangGraph agent, Gradio demo on Hugging Face Spaces
